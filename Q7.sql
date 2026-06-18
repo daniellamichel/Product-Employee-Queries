@@ -1,0 +1,1 @@
+SELECT NULL AS answer1,true AS answer2 ,false AS answer3, NULL AS answer4;
